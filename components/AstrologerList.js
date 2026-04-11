@@ -119,7 +119,7 @@ const AstrologerList = () => {
         expertise="Prashna, Vastu, Vedic"
         price="₹82/min"
         status="AVAILABLE"
-        color="purple"
+        color="orange"
         languages="Hindi, English, Sanskrit"
         image="https://api.builder.io/api/v1/image/assets/TEMP/af4cb50e0d1aadbd7e1ff502d3f59cf701634bfe?width=198"
       />
@@ -131,7 +131,7 @@ const AstrologerList = () => {
         expertise="Prashna, Vastu, Vedic"
         price="₹54/min"
         status="WAIT ~ 3 MINS"
-        color="purple"
+        color="orange"
         languages="Tamil, English, Sanskrit"
         image="https://api.builder.io/api/v1/image/assets/TEMP/4fb7ddf0b096a1c985d1f84a0d420e3d39ff0bc5?width=198"
       />
@@ -148,7 +148,7 @@ const styles = StyleSheet.create({
   },
   cardContainer: {
     position: 'relative',
-    backgroundColor: '#FDF2F8',
+    backgroundColor: '#FFF7ED',
     borderRadius: 12,
     padding: 10,
     marginBottom: 16,
@@ -251,7 +251,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#F59E0B', 
   },
   btnPurple: {
-    backgroundColor: '#8B5CF6', 
+    backgroundColor: '#F59E0B', 
   },
   btnText: {
     color: '#FFF',
@@ -264,13 +264,13 @@ const styles = StyleSheet.create({
     top: 25,
     left: 0,
     right: 0,
-    backgroundColor: '#4C0070',
+    backgroundColor: '#F97316',
     paddingVertical: 10,
     paddingHorizontal: 16,
     borderRadius: 10,
     zIndex: 10, 
     marginHorizontal: 0,
-    height: 60,
+    height: 70,
     justifyContent: 'center',
   },
   ongoingHeader: {
@@ -282,7 +282,7 @@ const styles = StyleSheet.create({
     flexDirection: 'column',
   },
   ongoingLabel: {
-    color: '#E9D5FF', 
+    color: '#FFD700', 
     fontSize: 11,
     marginBottom: 2,
   },

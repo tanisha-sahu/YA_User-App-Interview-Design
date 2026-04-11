@@ -6,7 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 const { width } = Dimensions.get('window');
 const TAB_WIDTH = width / 5;
 
-const ACTIVE_COLOR = '#8B00FF';
+const ACTIVE_COLOR = '#FF6B00';
 const INACTIVE_COLOR = '#757575';
 const BG_COLOR = '#FFFFFF';
 
@@ -15,18 +15,18 @@ const HomeIcon = ({ active }) => (
   <Svg width="32" height="32" viewBox="0 0 32 32" fill="none">
     <Defs>
       <RadialGradient id="sunGrad" cx="16" cy="16" r="12" gradientUnits="userSpaceOnUse">
-        <Stop offset="0.3" stopColor="#D000FF" />
-        <Stop offset="1" stopColor="#5D00B3" />
+        <Stop offset="0.3" stopColor="#FFD600" />
+        <Stop offset="1" stopColor="#FF8A00" />
       </RadialGradient>
     </Defs>
     <G transform="translate(1,1)">
       {/* Spiky Rays */}
       <Path 
         d="M15 0L16.5 4L20.5 2.5L20 6.5L24.5 6.5L22.5 10.5L26.5 12L23.5 15L27 17.5L23.5 19.5L25.5 23L21.5 23.5L22 28L18.5 25L16.5 29L15 25.5L13.5 29L11.5 25L8 28L8.5 23.5L4.5 23L6.5 19.5L3 17.5L6.5 15L3.5 12L7.5 10.5L5.5 6.5L10 6.5L9.5 2.5L13.5 4L15 0Z" 
-        fill={active ? "#3E0065" : INACTIVE_COLOR} // Dark purple rays
+        fill={active ? "#B34B00" : INACTIVE_COLOR} // Dark orange/brown rays
         stroke="none"
       />
-      <Circle cx="15" cy="15" r="7.5" fill="url(#sunGrad)" stroke="#3E0065" strokeWidth="1.5"/>
+      <Circle cx="15" cy="15" r="7.5" fill="url(#sunGrad)" stroke="#B34B00" strokeWidth="1.5"/>
     </G>
   </Svg>
 );
@@ -159,7 +159,7 @@ const styles = StyleSheet.create({
     width: 66,
     height: 66,
     borderRadius: 33,
-    backgroundColor: '#5B0096',
+    backgroundColor: '#FF6B00',
     alignItems: 'center',
     justifyContent: 'center',
     position: 'absolute',

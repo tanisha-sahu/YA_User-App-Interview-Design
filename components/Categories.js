@@ -61,10 +61,10 @@ const RingIcon = () => (
 
       <Path d="M11.5 9 L 14 6 L 20 6 L 22.5 9 L 20 14 L 14 14 Z" fill="white" stroke="white" strokeWidth="1" strokeLinejoin="round"/>
 
-      <Path d="M14 6 L 17 9 L 14 14" stroke="#5B0096" strokeWidth="0.8" />
-      <Path d="M20 6 L 17 9 L 20 14" stroke="#5B0096" strokeWidth="0.8" />
-      <Path d="M11.5 9 L 22.5 9" stroke="#5B0096" strokeWidth="0.8" />
-      <Path d="M17 9 L 17 6" stroke="#5B0096" strokeWidth="0.8" />
+      <Path d="M14 6 L 17 9 L 14 14" stroke="#B45309" strokeWidth="0.8" />
+      <Path d="M20 6 L 17 9 L 20 14" stroke="#B45309" strokeWidth="0.8" />
+      <Path d="M11.5 9 L 22.5 9" stroke="#B45309" strokeWidth="0.8" />
+      <Path d="M17 9 L 17 6" stroke="#B45309" strokeWidth="0.8" />
     </G>
   </Svg>
 );
@@ -175,7 +175,7 @@ const styles = StyleSheet.create({
     height: 68,
     borderRadius: 34,
     borderWidth: 3, 
-    borderColor: "#5B0096",
+    borderColor: "#F97316",
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: 'transparent',
@@ -185,7 +185,7 @@ const styles = StyleSheet.create({
     width: '100%',
     height: '100%',
     borderRadius: 34,
-    backgroundColor: "#5B0096",
+    backgroundColor: "#F97316",
     alignItems: 'center',
     justifyContent: 'center',
   },

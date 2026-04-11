@@ -16,9 +16,9 @@ const WalletIcon = () => (
 // 2. Menu Icon (Staggered Right Alignment)
 const MenuIcon = () => (
   <Svg width="32" height="24" viewBox="0 0 32 24" fill="none">
-    <Line x1="4" y1="6" x2="28" y2="6" stroke="#DDD6FE" strokeWidth="3" strokeLinecap="round" />
-    <Line x1="10" y1="14" x2="28" y2="14" stroke="#DDD6FE" strokeWidth="3" strokeLinecap="round" />
-    <Line x1="16" y1="22" x2="28" y2="22" stroke="#DDD6FE" strokeWidth="3" strokeLinecap="round" />
+    <Line x1="4" y1="6" x2="28" y2="6" stroke="#FFD600" strokeWidth="3" strokeLinecap="round" />
+    <Line x1="10" y1="14" x2="28" y2="14" stroke="#FFD600" strokeWidth="3" strokeLinecap="round" />
+    <Line x1="16" y1="22" x2="28" y2="22" stroke="#FFD600" strokeWidth="3" strokeLinecap="round" />
   </Svg>
 );
 
@@ -35,8 +35,8 @@ const BackgroundDecoration = () => (
   <Svg height="100%" width="100%" style={StyleSheet.absoluteFill}>
     <Defs>
        <RadialGradient id="grad" cx="20%" cy="20%" r="90%" gradientUnits="userSpaceOnUse">
-          <Stop offset="0" stopColor="#9C19E8" />
-          <Stop offset="1" stopColor="#5E0099" />
+          <Stop offset="0" stopColor="#FF9D00" />
+          <Stop offset="1" stopColor="#FF5E00" />
       </RadialGradient>
     </Defs>
     <Rect x="0" y="0" width={width} height="100%" fill="url(#grad)" />
@@ -110,7 +110,7 @@ const styles = StyleSheet.create({
     width: '100%',
     height: 230, // Exact height to fit components
     position: 'relative',
-    backgroundColor: '#5E0099', 
+    backgroundColor: '#FF5E00', 
   },
   backgroundWrapper: {
     ...StyleSheet.absoluteFillObject,

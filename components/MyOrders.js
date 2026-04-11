@@ -5,8 +5,8 @@ import Svg, { Path, Circle } from 'react-native-svg';
 // 1. Right Arrow Icon for "View Chat" (Exact match)
 const ArrowIcon = () => (
   <Svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-    <Circle cx="7" cy="7" r="6.5" stroke="#9300E8" strokeWidth="1" />
-    <Path d="M5.5 4L8.5 7L5.5 10" stroke="#9300E8" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+    <Circle cx="7" cy="7" r="6.5" stroke="#F97316" strokeWidth="1" />
+    <Path d="M5.5 4L8.5 7L5.5 10" stroke="#F97316" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
   </Svg>
 );
 
@@ -125,7 +125,7 @@ const styles = StyleSheet.create({
     marginTop: 8,
   },
   chatAgainBtn: {
-    backgroundColor: '#BF00FF',
+    backgroundColor: '#FB923C',
     paddingVertical: 8, 
     paddingHorizontal: 18,
     borderRadius: 6,

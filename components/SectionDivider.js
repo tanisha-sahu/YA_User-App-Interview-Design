@@ -23,7 +23,7 @@ const SectionDivider = ({ title }) => {
       <Svg width={width} height={24} viewBox={`0 0 ${width} 24`}>
         <Path 
           d={generateWave()}
-          stroke="#C084FC"
+          stroke="#FACC15"
           strokeWidth="2"
           fill="none"
         />

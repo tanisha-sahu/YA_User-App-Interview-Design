@@ -7,14 +7,14 @@ const { width } = Dimensions.get("window");
 export const OngoingChatBanner = () => (
   <View style={styles.ongoingWrapper}>
     <View style={styles.bg}>
-      <Svg width={width - 32} height={61} viewBox="0 0 343 61">
+      <Svg width="100%" height="70" viewBox="0 0 343 70" preserveAspectRatio="none">
         <Defs>
           <LinearGradient id="grad" x1="1" y1="0" x2="0" y2="0">
-            <Stop offset="0" stopColor="#910BFE" />
-            <Stop offset="1" stopColor="#32033F" />
+            <Stop offset="0" stopColor="#FF9D00" />
+            <Stop offset="1" stopColor="#FF5E00" />
           </LinearGradient>
         </Defs>
-        <Path d="M0 10C0 4.477 4.477 0 10 0H333C338.523 0 343 4.477 343 10V61H0V10Z" fill="url(#grad)" />
+        <Path d="M0 10C0 4.477 4.477 0 10 0H333C338.523 0 343 4.477 343 10V70H0V10Z" fill="url(#grad)" />
       </Svg>
     </View>
 
@@ -60,19 +60,19 @@ const styles = StyleSheet.create({
   ongoingWrapper: {
     marginHorizontal: 16,
     marginVertical: 20,
-    height: 61,
+    height: 70,
     position: "relative",
+    borderRadius: 10,
+    overflow: "hidden",
   },
   bg: {
-    position: "absolute",
-    top: 0,
-    left: 0,
+    ...StyleSheet.absoluteFillObject,
   },
   content: {
+    flex: 1,
     flexDirection: "row",
     justifyContent: "space-between",
-    paddingHorizontal: 20,
-    paddingTop: 10,
+    paddingHorizontal: 16,
     alignItems: "center",
   },
   ongoingText: {
@@ -140,7 +140,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   startText: {
-    color: "#3C0A36",
+    color: "#B45309",
     fontSize: 10,
     fontWeight: "700",
   },
